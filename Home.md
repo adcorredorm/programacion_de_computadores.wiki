@@ -7,6 +7,18 @@
 1. Introducción a la programación de computadores
     - Lenguajes 
                  ([diapositivas](https://drive.google.com/file/d/11naOaZh9MEXL5F0paVSB8B6S6Cz_nf2O/view?usp=sharing))
+             
+        - 24 Feb - Grupo 7 [Video](https://drive.google.com/file/d/1uJT1Gt4Gd4gE9HKKFrYjbKACJM81d9Rc/view?usp=sharing)
+        - 24 Feb - Grupo 17 [Parte 1](https://drive.google.com/file/d/1zpnQYLQ0S3lnnpWKDJlDJ41jB0LZ6bEc/view?usp=sharing) 
+                            [Parte 2](https://drive.google.com/file/d/1o20tQFA9N2KtUOstz9sKA3C3hPbVwxg7/view?usp=sharing)
+
+        - Asignación: Elaborar un **ensayo** de máximo 2 páginas acerca de uno de los siguientes temas:
+            
+            - ¿Cómo influye la computación en sus respectivas carreras?
+            - ¿Cómo ha influenciado el desarrollo de la computación a la sociedad?
+
+            Entrega: Aún por definir
+
 2. Conceptos básicos de programación
 3. Constructos básicos de programación
 4. Arreglos
