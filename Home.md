@@ -18,6 +18,9 @@
             - ¿Cómo ha influenciado el desarrollo de la computación a la sociedad?
 
             Entrega: Aún por definir
+    
+    - Problemas y Algoritmos
+                 ([diapositivas](https://drive.google.com/file/d/1LarGQWqoFWWHl0R5ZCq21MKsQ4NTuDKx/view?usp=sharing))
 
 2. Conceptos básicos de programación
 3. Constructos básicos de programación
