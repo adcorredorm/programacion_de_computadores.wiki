@@ -9,7 +9,7 @@
                  ([diapositivas](https://drive.google.com/file/d/11naOaZh9MEXL5F0paVSB8B6S6Cz_nf2O/view?usp=sharing))
              
         - 24 Feb - Grupo 7 [Video](https://drive.google.com/file/d/1uJT1Gt4Gd4gE9HKKFrYjbKACJM81d9Rc/view?usp=sharing)
-        - 24 Feb - Grupo 17 [Parte 1](https://drive.google.com/file/d/1zpnQYLQ0S3lnnpWKDJlDJ41jB0LZ6bEc/view?usp=sharing) 
+        | Grupo 17 [Parte 1](https://drive.google.com/file/d/1zpnQYLQ0S3lnnpWKDJlDJ41jB0LZ6bEc/view?usp=sharing) 
                             [Parte 2](https://drive.google.com/file/d/1o20tQFA9N2KtUOstz9sKA3C3hPbVwxg7/view?usp=sharing)
 
         - Asignación: Elaborar un **ensayo** de máximo 2 páginas acerca de uno de los siguientes temas:
@@ -17,10 +17,13 @@
             - ¿Cómo influye la computación en sus respectivas carreras?
             - ¿Cómo ha influenciado el desarrollo de la computación a la sociedad?
 
-            Entrega: Aún por definir
+            Entrega: [link](https://www.dropbox.com/request/30dMm9ASBRBTU6piDyw8) (Plazo de entrega 5 de Marzo 2021 11:59 PM)
     
     - Problemas y Algoritmos
                  ([diapositivas](https://drive.google.com/file/d/1LarGQWqoFWWHl0R5ZCq21MKsQ4NTuDKx/view?usp=sharing))
+
+        - 01 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1HBiXNsQzd-2ukH-HZBPicrEYe3KzJV9Y/view?usp=sharing)
+        | Grupo 17 [Video](https://drive.google.com/file/d/1jTg9Z9fk4mvzr718tSjIRb5F_8Uj8ks0/view?usp=sharing)
 
 2. Conceptos básicos de programación
 3. Constructos básicos de programación
