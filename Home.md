@@ -4,6 +4,8 @@
 
 [Syllabus](../blob/main/Syllabus.pdf) del curso.
 
+[Problemas solucionados en clase](../../tree/main/problemas_clase/).
+
 1. Introducción a la programación de computadores
     - Lenguajes 
                  ([diapositivas](https://drive.google.com/file/d/11naOaZh9MEXL5F0paVSB8B6S6Cz_nf2O/view?usp=sharing))
@@ -18,14 +20,14 @@
             - ¿Cómo ha influenciado el desarrollo de la computación a la sociedad?
 
             Entrega: [link](https://www.dropbox.com/request/30dMm9ASBRBTU6piDyw8) (Plazo de entrega 5 de Marzo 2021 11:59 PM)
-    
+
+
+2. Conceptos básicos de programación
     - Problemas y Algoritmos
                  ([diapositivas](https://drive.google.com/file/d/1LarGQWqoFWWHl0R5ZCq21MKsQ4NTuDKx/view?usp=sharing))
 
         - 01 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1HBiXNsQzd-2ukH-HZBPicrEYe3KzJV9Y/view?usp=sharing)
         | Grupo 17 [Video](https://drive.google.com/file/d/1jTg9Z9fk4mvzr718tSjIRb5F_8Uj8ks0/view?usp=sharing)
-
-2. Conceptos básicos de programación
 3. Constructos básicos de programación
 4. Arreglos
 5. Matrices
