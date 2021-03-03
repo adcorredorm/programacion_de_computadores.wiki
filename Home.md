@@ -4,7 +4,7 @@
 
 [Syllabus](../blob/main/Syllabus.pdf) del curso.
 
-[Problemas solucionados en clase](../../tree/main/problemas_clase/).
+[Problemas solucionados en clase](https://github.com/adcorredorm/programacion_de_computadores/tree/main/problemas_clase).
 
 1. Introducción a la programación de computadores
     - Lenguajes 
