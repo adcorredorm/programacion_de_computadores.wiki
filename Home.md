@@ -28,6 +28,11 @@
 
         - 01 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1HBiXNsQzd-2ukH-HZBPicrEYe3KzJV9Y/view?usp=sharing)
         | Grupo 17 [Video](https://drive.google.com/file/d/1jTg9Z9fk4mvzr718tSjIRb5F_8Uj8ks0/view?usp=sharing)
+
+        - 03 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1NeeCRlc8dnbZmJWRu0u3VYdeTn2Fa68B/view?usp=sharing)
+        | Grupo 17 [Parte 1](https://drive.google.com/file/d/1pkLXrATnms5XHaqFNlWxEH-DK623U-LN/view?usp=sharing) 
+                            [Parte 2](https://drive.google.com/file/d/1EPaUV8cPdyG0h4j2i4eCQO9vxFhk3y9w/view?usp=sharing)
+
 3. Constructos básicos de programación
     - Identificadores y Variables
                  ([diapositivas](https://drive.google.com/file/d/1jPAE1EHM6JRXuqak_Gh7z98jaexd7jMK/view?usp=sharing))
