@@ -29,6 +29,10 @@
         - 01 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1HBiXNsQzd-2ukH-HZBPicrEYe3KzJV9Y/view?usp=sharing)
         | Grupo 17 [Video](https://drive.google.com/file/d/1jTg9Z9fk4mvzr718tSjIRb5F_8Uj8ks0/view?usp=sharing)
 3. Constructos básicos de programación
+    - Identificadores y Variables
+                 ([diapositivas](https://drive.google.com/file/d/1jPAE1EHM6JRXuqak_Gh7z98jaexd7jMK/view?usp=sharing))
+    - Operadores y Expresiones
+                 ([diapositivas](https://drive.google.com/file/d/19qO6TyRIXkvNbWOVtJVXk5A73RynOH24/view?usp=sharing))
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
