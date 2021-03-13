@@ -6,6 +6,8 @@
 
 [Problemas solucionados en clase](https://github.com/adcorredorm/programacion_de_computadores/tree/main/problemas_clase).
 
+[UNCode](https://uncode.unal.edu.co/signin) para talleres en clase.
+
 1. Introducción a la programación de computadores
     - Lenguajes 
                  ([diapositivas](https://drive.google.com/file/d/11naOaZh9MEXL5F0paVSB8B6S6Cz_nf2O/view?usp=sharing))
@@ -36,8 +38,12 @@
 3. Constructos básicos de programación
     - Identificadores y Variables
                  ([diapositivas](https://drive.google.com/file/d/1jPAE1EHM6JRXuqak_Gh7z98jaexd7jMK/view?usp=sharing))
+        - 08 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1KSjkSKNEPzwqP7QXXrTfHB1rYzf8ViYt/view?usp=sharing)
+        | Grupo 17 [Video](https://drive.google.com/file/d/1gAO5yO3iwvTLUaVfMZW_VFB8AlHLwqMN/view?usp=sharing)
     - Operadores y Expresiones
                  ([diapositivas](https://drive.google.com/file/d/19qO6TyRIXkvNbWOVtJVXk5A73RynOH24/view?usp=sharing))
+        - 10 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1G3oW17P683FNdTta8DY2D-Ec8Zvpn0km/view?usp=sharing)
+        | Grupo 17 [Video](https://drive.google.com/file/d/1x6LnqdG34ACJSlbayrihyzvB6v6l-4FO/view?usp=sharing)
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
