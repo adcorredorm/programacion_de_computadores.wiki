@@ -46,6 +46,8 @@
         | Grupo 17 [Video](https://drive.google.com/file/d/1x6LnqdG34ACJSlbayrihyzvB6v6l-4FO/view?usp=sharing)
     - Funciones
                  ([diapositivas](https://drive.google.com/file/d/1qEpB7IWIjIrAKF3lH4zShU4TbgeAolYU/view?usp=sharing))
+        - 15 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1RK6yRp2drYNDnRKPd4thfwInbQ56Te9i/view?usp=sharing)
+        | Grupo 17 [Video](https://drive.google.com/file/d/1tJN9wUYe3V6qWQJ3VWfMHuwPAUHG0ez2/view?usp=sharing)
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
