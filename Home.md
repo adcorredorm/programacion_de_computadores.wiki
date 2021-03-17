@@ -8,6 +8,8 @@
 
 [UNCode](https://uncode.unal.edu.co/signin) para talleres en clase.
 
+[Problemas para resolver](https://drive.google.com/file/d/16iAnhPlkjoe7XDqdrLcBrc8KFqsz57JY/view?usp=sharing)
+
 1. Introducción a la programación de computadores
     - Lenguajes 
                  ([diapositivas](https://drive.google.com/file/d/11naOaZh9MEXL5F0paVSB8B6S6Cz_nf2O/view?usp=sharing))
@@ -48,6 +50,8 @@
                  ([diapositivas](https://drive.google.com/file/d/1qEpB7IWIjIrAKF3lH4zShU4TbgeAolYU/view?usp=sharing))
         - 15 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1RK6yRp2drYNDnRKPd4thfwInbQ56Te9i/view?usp=sharing)
         | Grupo 17 [Video](https://drive.google.com/file/d/1tJN9wUYe3V6qWQJ3VWfMHuwPAUHG0ez2/view?usp=sharing)
+    - Condicionales
+                 ([diapositivas](https://drive.google.com/file/d/1ntijoBGFbnIHQ9fMGArbNWvIDl4zxP5N/view?usp=sharing))
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
