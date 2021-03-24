@@ -54,6 +54,8 @@
                  ([diapositivas](https://drive.google.com/file/d/1ntijoBGFbnIHQ9fMGArbNWvIDl4zxP5N/view?usp=sharing))
         - 17 Mar - Grupo 7 [Video](https://drive.google.com/file/d/1cpeN_BbKMb5KdWh96IMraaF8bBADSeNP/view?usp=sharing)
         | Grupo 17 [Video](https://drive.google.com/file/d/169KORMD4SRvspZaC2NGcaMv1Mjcfd299/view?usp=sharing)
+    - Ciclos Hacer y Hacer Mientras
+                 ([diapositivas](https://drive.google.com/file/d/1d8aQKZBrp7-tFxVJa_7ZhHJthVNoMLSC/view?usp=sharing))
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
