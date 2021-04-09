@@ -57,6 +57,8 @@
     - Ciclos Hacer y Hacer Mientras
                  ([diapositivas](https://drive.google.com/file/d/1d8aQKZBrp7-tFxVJa_7ZhHJthVNoMLSC/view?usp=sharing))
         - 24 Mar - [Video](https://drive.google.com/file/d/1bpoCmmOX4xclpZIsO7UJX_YahnDfEAsg/view?usp=sharing)
+    - Ciclos Para
+                 ([diapositivas](https://drive.google.com/file/d/1kl1liW6A-DB_-raFJ-1cUCfTZd8mdP2f/view?usp=sharing))
 4. Arreglos
 5. Matrices
 6. Cadenas de caracteres
